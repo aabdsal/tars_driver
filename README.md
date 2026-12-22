@@ -19,7 +19,7 @@ tars_drivers/
 │   └─ tars_bringup/
 │       └─ bringup/
 └─ docs/ 
-    ├─ roadmap.md # Plan y entregables
+    ├─ README.md # Plan y entregables
     ├─ entregables/ 
     └─ datasheets/ 
 ```
