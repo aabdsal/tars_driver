@@ -2,7 +2,7 @@
 
 ## Resumen
 
-Este proyecto tiene como finalidad actualizar el controlador Swerve drive del rover integrando motores más avanzados (Maxon HEJ 70-48-60 y RobStride RS03) que ofrecen mejores prestaciones y seguridad en comparación con los motores actuales.
+Este proyecto tiene como finalidad actualizar el controlador Swerve drive del rover integrando motores más avanzados (Cubemars Ak-60-39 v2.0-3.0) que ofrecen mejores prestaciones y seguridad en comparación con los motores actuales.
 
 ## Estructura del Proyecto
 
@@ -18,7 +18,7 @@ tars_drivers/
 │   └─ tars_bringup/
 │       └─ bringup/
 └─ docs/ 
-    ├─ README.md # Plan y entregables
+    ├─ PLAN_PROYECTO.md # Plan y entregables
     ├─ entregables/ 
     └─ datasheets/ 
 ```
