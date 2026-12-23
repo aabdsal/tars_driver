@@ -14,8 +14,7 @@ tars_drivers/
 │   ├─ controllers/
 │   │   └─ ffw_swerve_drive_controller/
 │   ├─ hardware/
-│       ├─ maxon_hej_ethercat/
-│       └─ rs03_canopen/
+│   │   └─ cubemars_ak60_driver/
 │   └─ tars_bringup/
 │       └─ bringup/
 └─ docs/ 
