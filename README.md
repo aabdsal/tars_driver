@@ -16,7 +16,7 @@ tars_drivers/
 │   ├─ hardware/
 │   │   └─ cubemars_ak60_driver/
 │   └─ tars_bringup/
-│       └─ bringup/
+│       └─ launch/
 └─ docs/ 
     ├─ PLAN_PROYECTO.md # Plan y entregables
     ├─ entregables/ 
